@@ -1,4 +1,4 @@
-saldo = 1000.0
+aldo = 1000.0
 while True:
     print("Bienvenido a su cajero automático ")
     print("Menú del Cajero")
@@ -35,3 +35,20 @@ while True:
                                 break
                         elif salida_vuelta == "no":
                                 print("Has salido del programa")
+
+                        else:
+                                print("Escribe si o no: ")
+    elif opcion == "3":
+          while True:
+            print("MC/Retirar dinero")
+            retiro = float(input("¿Cuanto desea retirar?: "))
+            if retiro <= 0:
+                print ("El retiro debe de ser mayor a 0")
+            else:
+                saldo-=retiro
+                print(f"retiro completado, ahora tienes ${saldo:.2f}")
+                salida_vuelta = input("¿Desea regresar al Menú del Cajero? (si/no): ")
+                if salida_vuelta == "si":
+                        break
+                elif salida_vuelta == "no":
+                        print("Has salido del programa")
